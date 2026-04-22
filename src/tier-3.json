@@ -1,0 +1,154 @@
+{
+  "brand": {
+    "name": "Legal",
+    "suffix": "Direct",
+    "badge": "PROFESSIONAL",
+    "logoColor": "var(--gold)"
+  },
+  "nav": {
+    "links": [
+      { "id": "services", "label": "Services" },
+      { "id": "why-us", "label": "Why Us" },
+      { "id": "faq", "label": "FAQ" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "cta": "Start a Consultation"
+  },
+  "hero": {
+    "pill": "Professional Legal Guidance",
+    "title": "Legal Services",
+    "subtitle": "Made",
+    "highlight": "Simple",
+    "description": "Professional documentation, compliance, and guidance for every need. No jargon, no heavy claims—just clear paths forward.",
+    "ctaPrimary": "Get Started",
+    "ctaSecondary": "View Services",
+    "trustBar": [
+      { "icon": "Shield", "label": "100% Confidential" },
+      { "icon": "Clock", "label": "Efficient Turnaround" },
+      { "icon": "CheckCircle", "label": "Expert Drafting" }
+    ]
+  },
+  "services": {
+    "label": "Our Expertise",
+    "title": "Choose who you are.",
+    "titleGradient": "We’ll guide you through the rest.",
+    "description": "Select the category that best describes your needs to see how we can assist you.",
+    "groups": [
+      {
+        "icon": "Users",
+        "title": "For Individuals",
+        "audience": "Salaried | Families | Property Owners | Seniors",
+        "problems": [
+          "I need to make a Will but don’t know how.",
+          "Family property dispute / partition issues.",
+          "Property registration or name transfer."
+        ],
+        "items": [
+          "Will Drafting & Estate Planning",
+          "Family & Matrimonial Matters",
+          "Property Documentation & Registration",
+          "Civil & Consumer Disputes",
+          "Power of Attorney & Legal Notices"
+        ]
+      },
+      {
+        "icon": "Building2",
+        "title": "For Businesses & Organisations",
+        "audience": "Startups | Companies | Firms | NGOs",
+        "problems": [
+          "How do I register and stay compliant?",
+          "Contract drafting and vendor agreements.",
+          "Trademark and brand protection."
+        ],
+        "items": [
+          "Company / LLP Registration & Compliance",
+          "Contract Drafting & Review",
+          "Intellectual Property (Trademark/Copyright)",
+          "Labour & Employment Law",
+          "Commercial Disputes & Recovery"
+        ]
+      },
+      {
+        "icon": "Globe",
+        "title": "For NRIs & International Clients",
+        "audience": "Non-Resident Indians | Cross-border Matters",
+        "problems": [
+          "I can't travel—how do I handle property?",
+          "Inheritance and succession back home.",
+          "Legal representation without travelling."
+        ],
+        "items": [
+          "NRI Property Management & Disputes",
+          "Inheritance, Succession & Will Execution",
+          "Power of Attorney & Representation",
+          "Family Law for NRIs",
+          "Documentation & Compliance"
+        ]
+      }
+    ],
+    "note": "Clear guidance • Proper documentation • End-to-end support"
+  },
+  "whyUs": {
+    "label": "Why Choose Us",
+    "title": "Calm, simple, and",
+    "titleAccent": "human-focused",
+    "subtitle": "legal support.",
+    "description": "We believe legal services should be accessible and understandable. We remove the cognitive overload and focus on what you actually worry about.",
+    "pills": [
+      { "icon": "Shield", "label": "Privacy Focused" },
+      { "icon": "MessageCircle", "label": "Simple Language" },
+      { "icon": "BadgeCheck", "label": "Proper Ethics" }
+    ],
+    "benefits": [
+      { "icon": "Search", "title": "Transparency", "desc": "No hidden fees or complex legal terms. We explain every step clearly." },
+      { "icon": "Zap", "title": "Speed", "desc": "Digitized processes for faster documentation and filings." },
+      { "icon": "Lock", "title": "Security", "desc": "Your documents and data are stored with bank-grade encryption." },
+      { "icon": "TrendingUp", "title": "Growth", "desc": "We handle the legalities so your business or personal assets can grow safely." }
+    ]
+  },
+  "faq": {
+    "label": "Common Questions",
+    "title": "Everything you",
+    "titleAccent": "need to know.",
+    "items": [
+      { "q": "Do I need to visit your office in person?", "a": "For most documentation and advisory services, everything can be handled remotely via secure video calls and digital document sharing. We only require physical presence when legally mandated for registrations." },
+      { "q": "How do you handle NRI matters remotely?", "a": "We specialse in NRI services, using Power of Attorney and digital compliance to represent you in India without you having to travel." },
+      { "q": "Are your documents legally binding?", "a": "Yes, all our drafts are prepared by qualified legal professionals and comply with relevant Indian or International laws." }
+    ]
+  },
+  "contact": {
+    "label": "Get in Touch",
+    "title": "Ready to",
+    "titleGradient": "start?",
+    "titleSuffix": "Talk to us today.",
+    "description": "We are here to help you navigate your legal journey with clarity and trust.",
+    "items": [
+      { "icon": "Mail", "label": "Email us", "value": "contact@legaldirect.com" },
+      { "icon": "Phone", "label": "Call us", "value": "+91 98765 43210" },
+      { "icon": "MapPin", "label": "Office", "value": "Chancery Chambers, Level 4, New Delhi" }
+    ],
+    "form": {
+      "title": "Send a Message",
+      "placeholders": {
+        "name": "Full Name",
+        "phone": "Phone Number",
+        "email": "Email Address"
+      },
+      "cta": "Submit Request",
+      "successTitle": "Message Sent",
+      "successMsg": "We'll get back to you within 24 hours."
+    }
+  },
+  "footer": {
+    "description": "Professional documentation and guidance for individuals, businesses, and NRIs. Building trust through clarity.",
+    "links": {
+      "services": [
+        "Estate Planning",
+        "Company Compliance",
+        "NRI Property",
+        "Contract Drafting"
+      ]
+    },
+    "disclaimer": "© 2026 Legal Direct. Disclaimer: We are a legal service provider, not a law firm. This website is for informational purposes only."
+  }
+}
